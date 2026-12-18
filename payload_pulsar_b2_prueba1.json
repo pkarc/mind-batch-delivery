@@ -1,0 +1,17 @@
+{
+ "mode": "BATCH_LIST",
+ "storage_source": "minio-a",
+ "bucket": "trinet",
+ "groups": [
+  {
+   "prefix": "2026/07/13/4c41d14b/20260713_162927_70d8cce7",
+   "inputs": {
+    "video": "20260713_162927_70d8cce7.mp4",
+    "imu": "20260713_162927_70d8cce7.imu",
+    "vts": "20260713_162927_70d8cce7.vts"
+   },
+   "external_id": "20260713_162927_70d8cce7"
+  }
+ ],
+ "idempotency_key": "b2-recordings-2026-12-04-prueba1"
+}

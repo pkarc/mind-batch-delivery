@@ -1,0 +1,89 @@
+{
+  "schema": "mcap-metadata-manifest/1",
+  "group": "20260716_014638_473d9639",
+  "shared": {
+    "calibration_json": {
+      "content": "{\n  \"format\": \"trinet-mono-calibration/1\",\n  \"hardware\": \"Trinet\",\n  \"hardware_version\": \"V1\",\n  \"calibration_type\": \"batch\",\n  \"lens\": \"~180\\u00b0 fisheye\",\n  \"shutter\": \"rolling\",\n  \"calibration_date\": \"2026-09-26\",\n  \"conventions\": {\n    \"intrinsics_model\": \"equidistant (Kannala-Brandt fisheye), distortion = [k1, k2, k3, k4]\",\n    \"T_cam_imu\": \"4x4, maps a point from the IMU frame into the camera frame\",\n    \"timeshift\": \"t_imu = t_cam + timeshift_cam_imu_s\",\n    \"imu_noise\": \"continuous-time noise densities / random walks (Kalibr / OpenVINS convention)\",\n    \"units\": \"pixels for intrinsics, metres for translations, seconds for timeshift\"\n  },\n  \"intrinsics\": {\n    \"image_size\": [\n      1920,\n      1080\n    ],\n    \"model\": \"equidistant\",\n    \"fx\": 591.489407561281,\n    \"fy\": 590.4795083872973,\n    \"cx\": 930.5859929632509,\n    \"cy\": 525.0224057723149,\n    \"distortion\": [\n      0.14370977208596344,\n      0.07783329943428254,\n      -0.09724849940933722,\n      0.022506755548003687\n    ]\n  },\n  \"T_cam_imu\": [\n    [\n      0.009280028413546235,\n      -0.9999398983609838,\n      -0.005837871056096365,\n      -0.0027340130248140753\n    ],\n    [\n      -0.998475308971493,\n      -0.009583812559343135,\n      0.05436182402300138,\n      0.012103690092096189\n    ],\n    [\n      -0.05441450585022497,\n      0.005324490834925904,\n      -0.9985042370217682,\n      -0.018148611522592877\n    ],\n    [\n      0.0,\n      0.0,\n      0.0,\n      1.0\n    ]\n  ],\n  \"timeshift_cam_imu_s\": -0.006341894128994274,\n  \"imu\": {\n    \"rate_hz\": 571.6,\n    \"gyro_noise_density\": 0.0002617993877991494,\n    \"gyro_random_walk\": 1e-05,\n    \"accel_noise_density\": 0.0022555295,\n    \"accel_random_walk\": 5e-05\n  },\n  \"extrinsics\": {\n    \"T_cam_imu\": [\n      [\n        0.009280028413546235,\n        -0.9999398983609838,\n        -0.005837871056096365,\n        -0.0027340130248140753\n      ],\n      [\n        -0.998475308971493,\n        -0.009583812559343135,\n        0.05436182402300138,\n        0.012103690092096189\n      ],\n      [\n        -0.05441450585022497,\n        0.005324490834925904,\n        -0.9985042370217682,\n        -0.018148611522592877\n      ],\n      [\n        0.0,\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"R_cam_imu\": [\n      [\n        0.009280028413546235,\n        -0.9999398983609838,\n        -0.005837871056096365\n      ],\n      [\n        -0.998475308971493,\n        -0.009583812559343135,\n        0.05436182402300138\n      ],\n      [\n        -0.05441450585022497,\n        0.005324490834925904,\n        -0.9985042370217682\n      ]\n    ],\n    \"t_cam_imu_m\": [\n      -0.0027340130248140753,\n      0.012103690092096189,\n      -0.018148611522592877\n    ],\n    \"timeshift_cam_imu_sec\": -0.006341894128994274,\n    \"timeshift_sign_convention\": \"t_imu = t_cam + timeshift_cam_imu_s\"\n  }\n}"
+    },
+    "intrinsics_validity": {
+      "ok": "true",
+      "valid_radius_px": "inf",
+      "required_radius_px": "1134.4",
+      "distortion_refit": "false"
+    },
+    "device": {
+      "device_id": "4c41d14bb70f4e9d311fd31e33c308e9"
+    },
+    "calibration_selection": {
+      "mode": "batch",
+      "file": "trinet_V1_batch_calibration.json",
+      "recording_device_id": "4c41d14bb70f4e9d311fd31e33c308e9",
+      "provisional": "false"
+    },
+    "perception_describe_task": {
+      "task_name": "Inspecting and peeling adhesive label rolls",
+      "task_description": "The person works at a stainless steel table handling long continuous rolls of adhesive labels. They inspect individual labels along the strip, manually peeling and separating specific sections or backing paper, and occasionally discarding scrap strips into a bin. The task involves rolls of printed labels, backing liners, and bare hands on a packaging workstation.",
+      "task_name_es": "Inspección y pelado de rollos de etiquetas adhesivas",
+      "task_description_es": "La persona trabaja en una mesa de acero inoxidable manipulando rollos continuos de etiquetas adhesivas. Inspecciona las etiquetas a lo largo de la tira, despegando y separando manualmente secciones específicas o papel de soporte, y desechando ocasionalmente tiras sobrantes en un contenedor. La tarea involucra rollos de etiquetas impresas, bandas de soporte y trabajo manual en una estación de envasado.",
+      "direction": "separating",
+      "direction_evidence": "The person repeatedly peels and strips backing tape/labels off the rolls and deposits discarded strips into a waste basket.",
+      "review_verdict": "ok",
+      "review_flags": "[]",
+      "video_topic": "/camera/image/compressed",
+      "duration_s": "2438.07",
+      "num_frames_sent": "12",
+      "model_name": "gemini-3.8-flash",
+      "prompt_version": "1",
+      "prompt_sha256": "39d4aebdb0c2",
+      "context_source": "",
+      "context_sha256": "",
+      "generated_at": "2026-10-31T12:20:40+00:00",
+      "status": "draft"
+    }
+  },
+  "per_part": {
+    "0": {
+      "split_info": {
+        "id": "20260716_014638_473d9639_seg000",
+        "session_id": "20260716_014638_473d9639",
+        "segment_index": "0",
+        "total_segments": "3",
+        "start_offset_s": "0.000000",
+        "end_offset_s": "899.666937",
+        "source_filename": "video.mcap"
+      }
+    },
+    "1": {
+      "split_info": {
+        "id": "20260716_014638_473d9639_seg001",
+        "session_id": "20260716_014638_473d9639",
+        "segment_index": "1",
+        "total_segments": "3",
+        "start_offset_s": "899.666937",
+        "end_offset_s": "1799.999939",
+        "source_filename": "video.mcap"
+      }
+    },
+    "2": {
+      "split_info": {
+        "id": "20260716_014638_473d9639_seg002",
+        "session_id": "20260716_014638_473d9639",
+        "segment_index": "2",
+        "total_segments": "3",
+        "start_offset_s": "1799.999939",
+        "end_offset_s": "2438.068774",
+        "source_filename": "video.mcap"
+      }
+    }
+  },
+  "report": {
+    "categories": {
+      "0": "deliverable_full",
+      "1": "deliverable_full",
+      "2": "deliverable_full"
+    },
+    "flags": [],
+    "perception_describe_task_from": "deliverable",
+    "device_id_from": "deliverable"
+  }
+}

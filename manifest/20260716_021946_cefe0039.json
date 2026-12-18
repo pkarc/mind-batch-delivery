@@ -1,0 +1,77 @@
+{
+  "schema": "mcap-metadata-manifest/1",
+  "group": "20260716_021946_cefe0039",
+  "shared": {
+    "calibration_json": {
+      "content": "{\n  \"format\": \"trinet-mono-calibration/1\",\n  \"hardware\": \"Trinet\",\n  \"hardware_version\": \"V1\",\n  \"calibration_type\": \"batch\",\n  \"lens\": \"~180\\u00b0 fisheye\",\n  \"shutter\": \"rolling\",\n  \"calibration_date\": \"2026-09-26\",\n  \"conventions\": {\n    \"intrinsics_model\": \"equidistant (Kannala-Brandt fisheye), distortion = [k1, k2, k3, k4]\",\n    \"T_cam_imu\": \"4x4, maps a point from the IMU frame into the camera frame\",\n    \"timeshift\": \"t_imu = t_cam + timeshift_cam_imu_s\",\n    \"imu_noise\": \"continuous-time noise densities / random walks (Kalibr / OpenVINS convention)\",\n    \"units\": \"pixels for intrinsics, metres for translations, seconds for timeshift\"\n  },\n  \"intrinsics\": {\n    \"image_size\": [\n      1920,\n      1080\n    ],\n    \"model\": \"equidistant\",\n    \"fx\": 591.489407561281,\n    \"fy\": 590.4795083872973,\n    \"cx\": 930.5859929632509,\n    \"cy\": 525.0224057723149,\n    \"distortion\": [\n      0.14370977208596344,\n      0.07783329943428254,\n      -0.09724849940933722,\n      0.022506755548003687\n    ]\n  },\n  \"T_cam_imu\": [\n    [\n      0.009280028413546235,\n      -0.9999398983609838,\n      -0.005837871056096365,\n      -0.0027340130248140753\n    ],\n    [\n      -0.998475308971493,\n      -0.009583812559343135,\n      0.05436182402300138,\n      0.012103690092096189\n    ],\n    [\n      -0.05441450585022497,\n      0.005324490834925904,\n      -0.9985042370217682,\n      -0.018148611522592877\n    ],\n    [\n      0.0,\n      0.0,\n      0.0,\n      1.0\n    ]\n  ],\n  \"timeshift_cam_imu_s\": -0.006341894128994274,\n  \"imu\": {\n    \"rate_hz\": 571.6,\n    \"gyro_noise_density\": 0.0002617993877991494,\n    \"gyro_random_walk\": 1e-05,\n    \"accel_noise_density\": 0.0022555295,\n    \"accel_random_walk\": 5e-05\n  },\n  \"extrinsics\": {\n    \"T_cam_imu\": [\n      [\n        0.009280028413546235,\n        -0.9999398983609838,\n        -0.005837871056096365,\n        -0.0027340130248140753\n      ],\n      [\n        -0.998475308971493,\n        -0.009583812559343135,\n        0.05436182402300138,\n        0.012103690092096189\n      ],\n      [\n        -0.05441450585022497,\n        0.005324490834925904,\n        -0.9985042370217682,\n        -0.018148611522592877\n      ],\n      [\n        0.0,\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"R_cam_imu\": [\n      [\n        0.009280028413546235,\n        -0.9999398983609838,\n        -0.005837871056096365\n      ],\n      [\n        -0.998475308971493,\n        -0.009583812559343135,\n        0.05436182402300138\n      ],\n      [\n        -0.05441450585022497,\n        0.005324490834925904,\n        -0.9985042370217682\n      ]\n    ],\n    \"t_cam_imu_m\": [\n      -0.0027340130248140753,\n      0.012103690092096189,\n      -0.018148611522592877\n    ],\n    \"timeshift_cam_imu_sec\": -0.006341894128994274,\n    \"timeshift_sign_convention\": \"t_imu = t_cam + timeshift_cam_imu_s\"\n  }\n}"
+    },
+    "intrinsics_validity": {
+      "ok": "true",
+      "valid_radius_px": "inf",
+      "required_radius_px": "1134.4",
+      "distortion_refit": "false"
+    },
+    "device": {
+      "device_id": "4c41d14bb70f4e9d311fd31e33c308e9"
+    },
+    "calibration_selection": {
+      "mode": "batch",
+      "file": "trinet_V1_batch_calibration.json",
+      "recording_device_id": "4c41d14bb70f4e9d311fd31e33c308e9",
+      "provisional": "false"
+    },
+    "perception_describe_task": {
+      "task_name": "Applying corrective stickers to label rolls",
+      "task_description": "The goal is to manually place small corrective or nutritional overlay stickers onto pre-printed product labels on a continuous roll. The worker unwinds sections of an agave syrup label roll across a stainless steel table, aligns and adheres individual small stickers onto each consecutive printed label by hand, and feeds or rewinds the strip. The materials involved include large rolls of printed labels ('Sirope de Agave Orgánico'), smaller overlay stickers, and cardboard core rolls.",
+      "task_name_es": "Pegado de etiquetas correctoras en rollos de etiquetas",
+      "task_description_es": "El objetivo es colocar manualmente pequeñas etiquetas adhesivas correctoras sobre etiquetas de producto preimpresas dispuestas en un rollo continuo. La operaria desenrolla tramos de un rollo de etiquetas de sirope de agave sobre una mesa de acero inoxidable, alinea y adhiere a mano una pequeña pegatina sobre cada etiqueta impresa consecutiva, y va enrollando o desplazando la tira. Los materiales involucrados incluyen rollos grandes de etiquetas impresas ('Sirope de Agave Orgánico'), pegatinas superpuestas más pequeñas y bobinas de cartón.",
+      "direction": "joining",
+      "direction_evidence": "Small secondary overlay stickers are progressively attached onto the main labels along the strip, adding material onto the unwound rolls.",
+      "review_verdict": "ok",
+      "review_flags": "[]",
+      "video_topic": "/camera/image/compressed",
+      "duration_s": "1749.0",
+      "num_frames_sent": "12",
+      "model_name": "gemini-3.8-flash",
+      "prompt_version": "1",
+      "prompt_sha256": "39d4aebdb0c2",
+      "context_source": "",
+      "context_sha256": "",
+      "generated_at": "2026-10-31T13:03:02+00:00",
+      "status": "draft"
+    }
+  },
+  "per_part": {
+    "0": {
+      "split_info": {
+        "id": "20260716_021946_cefe0039_seg000",
+        "session_id": "20260716_021946_cefe0039",
+        "segment_index": "0",
+        "total_segments": "2",
+        "start_offset_s": "0.000000",
+        "end_offset_s": "899.998466",
+        "source_filename": "video.mcap"
+      }
+    },
+    "1": {
+      "split_info": {
+        "id": "20260716_021946_cefe0039_seg001",
+        "session_id": "20260716_021946_cefe0039",
+        "segment_index": "1",
+        "total_segments": "2",
+        "start_offset_s": "899.998466",
+        "end_offset_s": "1749.000000",
+        "source_filename": "video.mcap"
+      }
+    }
+  },
+  "report": {
+    "categories": {
+      "0": "deliverable_full",
+      "1": "deliverable_full"
+    },
+    "flags": [],
+    "perception_describe_task_from": "deliverable",
+    "device_id_from": "deliverable"
+  }
+}

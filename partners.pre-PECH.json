@@ -1,0 +1,17 @@
+{
+  "PACKAGE SOLUTIONS": {
+    "site_id": "PACKSOL",
+    "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+    "task_category": "Labeling",
+    "gloves": false,
+    "workers": {
+      "0a53e638": "PACKSOL_W001",
+      "4c41d14b": "PACKSOL_W002",
+      "536ab859": "PACKSOL_W003",
+      "6298ed1b": "PACKSOL_W004",
+      "cc20f0c1": "PACKSOL_W005"
+    },
+    "confirmado": true,
+    "_notas": "site_description generada a partir de los task_description del batch (aceptada por el usuario sin cambios); worker_id generados como PACKSOL_W001… por device_tag ascendente"
+  }
+}

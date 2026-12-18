@@ -1,0 +1,56 @@
+{
+  "schema": "mcap-metadata-manifest/1",
+  "group": "20260714_224045_25372f9f",
+  "shared": {
+    "calibration_json": {
+      "content": "{\n  \"format\": \"trinet-mono-calibration/1\",\n  \"hardware\": \"Trinet\",\n  \"hardware_version\": \"V1\",\n  \"calibration_type\": \"batch\",\n  \"lens\": \"~180\\u00b0 fisheye\",\n  \"shutter\": \"rolling\",\n  \"calibration_date\": \"2026-09-26\",\n  \"conventions\": {\n    \"intrinsics_model\": \"equidistant (Kannala-Brandt fisheye), distortion = [k1, k2, k3, k4]\",\n    \"T_cam_imu\": \"4x4, maps a point from the IMU frame into the camera frame\",\n    \"timeshift\": \"t_imu = t_cam + timeshift_cam_imu_s\",\n    \"imu_noise\": \"continuous-time noise densities / random walks (Kalibr / OpenVINS convention)\",\n    \"units\": \"pixels for intrinsics, metres for translations, seconds for timeshift\"\n  },\n  \"intrinsics\": {\n    \"image_size\": [\n      1920,\n      1080\n    ],\n    \"model\": \"equidistant\",\n    \"fx\": 591.489407561281,\n    \"fy\": 590.4795083872973,\n    \"cx\": 930.5859929632509,\n    \"cy\": 525.0224057723149,\n    \"distortion\": [\n      0.14370977208596344,\n      0.07783329943428254,\n      -0.09724849940933722,\n      0.022506755548003687\n    ]\n  },\n  \"T_cam_imu\": [\n    [\n      0.009280028413546235,\n      -0.9999398983609838,\n      -0.005837871056096365,\n      -0.0027340130248140753\n    ],\n    [\n      -0.998475308971493,\n      -0.009583812559343135,\n      0.05436182402300138,\n      0.012103690092096189\n    ],\n    [\n      -0.05441450585022497,\n      0.005324490834925904,\n      -0.9985042370217682,\n      -0.018148611522592877\n    ],\n    [\n      0.0,\n      0.0,\n      0.0,\n      1.0\n    ]\n  ],\n  \"timeshift_cam_imu_s\": -0.006341894128994274,\n  \"imu\": {\n    \"rate_hz\": 571.6,\n    \"gyro_noise_density\": 0.0002617993877991494,\n    \"gyro_random_walk\": 1e-05,\n    \"accel_noise_density\": 0.0022555295,\n    \"accel_random_walk\": 5e-05\n  },\n  \"extrinsics\": {\n    \"T_cam_imu\": [\n      [\n        0.009280028413546235,\n        -0.9999398983609838,\n        -0.005837871056096365,\n        -0.0027340130248140753\n      ],\n      [\n        -0.998475308971493,\n        -0.009583812559343135,\n        0.05436182402300138,\n        0.012103690092096189\n      ],\n      [\n        -0.05441450585022497,\n        0.005324490834925904,\n        -0.9985042370217682,\n        -0.018148611522592877\n      ],\n      [\n        0.0,\n        0.0,\n        0.0,\n        1.0\n      ]\n    ],\n    \"R_cam_imu\": [\n      [\n        0.009280028413546235,\n        -0.9999398983609838,\n        -0.005837871056096365\n      ],\n      [\n        -0.998475308971493,\n        -0.009583812559343135,\n        0.05436182402300138\n      ],\n      [\n        -0.05441450585022497,\n        0.005324490834925904,\n        -0.9985042370217682\n      ]\n    ],\n    \"t_cam_imu_m\": [\n      -0.0027340130248140753,\n      0.012103690092096189,\n      -0.018148611522592877\n    ],\n    \"timeshift_cam_imu_sec\": -0.006341894128994274,\n    \"timeshift_sign_convention\": \"t_imu = t_cam + timeshift_cam_imu_s\"\n  }\n}"
+    },
+    "intrinsics_validity": {
+      "ok": "true",
+      "valid_radius_px": "inf",
+      "required_radius_px": "1134.4",
+      "distortion_refit": "false"
+    },
+    "device": {
+      "device_id": "cc20f0c1f63aef32b5a66eae321d081b"
+    },
+    "calibration_selection": {
+      "mode": "batch",
+      "file": "trinet_V1_batch_calibration.json",
+      "recording_device_id": "cc20f0c1f63aef32b5a66eae321d081b",
+      "provisional": "true"
+    },
+    "perception_describe_task": {
+      "task_name": "Inspecting and peeling product label rolls",
+      "task_description": "The person inspects and removes defective printed sausage labels from rolls along a stainless steel workbench. They unroll sections of Oscar Mayer label strips, peel individual defective labels by hand from the backing paper, and discard or fold the removed labels. The task is performed manually alongside other workers using rolls of adhesive packaging labels.",
+      "task_name_es": "Inspeccionando y despegando rollos de etiquetas",
+      "task_description_es": "La persona inspecciona y retira etiquetas impresas de salchichas defectuosas de varios rollos sobre una mesa de trabajo de acero inoxidable. Desenrolla secciones de las tiras de etiquetas de Oscar Mayer, despega a mano etiquetas defectuosas individuales del papel soporte y las descarta o pliega. La tarea se realiza manualmente junto a otros operarios utilizando rollos de etiquetas adhesivas para empaque.",
+      "direction": "separating",
+      "direction_evidence": "The person unrolls the backing liner and continuously peels individual adhesive labels off the roll, gathering the removed labels in hand by the end.",
+      "review_verdict": "ok",
+      "review_flags": "[]",
+      "video_topic": "",
+      "duration_s": "95.0",
+      "num_frames_sent": "12",
+      "model_name": "gemini-3.8-flash",
+      "prompt_version": "1",
+      "prompt_sha256": "39d4aebdb0c2",
+      "context_source": "",
+      "context_sha256": "",
+      "generated_at": "2026-10-30T10:01:07+00:00",
+      "status": "draft",
+      "metadata_restored": "true"
+    }
+  },
+  "per_part": {},
+  "report": {
+    "categories": {
+      "0": "deliverable_empty"
+    },
+    "flags": [
+      "part_0_no_split_info"
+    ],
+    "perception_describe_task_from": "task_context",
+    "device_id_from": "imu"
+  }
+}

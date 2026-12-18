@@ -1,0 +1,555 @@
+{
+  "defaults": {
+    "device_model": "Panoculon Trinet",
+    "mount": "head",
+    "stabilization": "none",
+    "native_resolution": [
+      2304,
+      1296
+    ],
+    "task_domain": "manufacturing",
+    "setting": "in_situ",
+    "flags": []
+  },
+  "clips": {
+    "20261014_173215_6cbe769e-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_6cbe769e-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id4": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id5": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id6": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id7": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id8": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id9": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id10": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_8f1a58e0-id11": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_b09f5196-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_b09f5196-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173215_b09f5196-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W006"
+    },
+    "20261014_173840_d740efa0-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_d740efa0-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_d740efa0-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_d740efa0-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_180048_8c65b15f-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_8c65b15f-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_8c65b15f-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_a7fc516f-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_a7fc516f-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_a7fc516f-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_a7fc516f-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_a7fc516f-id4": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_a7fc516f-id5": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_a7fc516f-id6": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_231528_1dd741fc-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261014_231528_469fadb5-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261014_231528_5949cdbd-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261014_231528_aa7cca9e-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261014_231528_aa7cca9e-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261014_231528_ad81f18e-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261014_231702_07a2ca13-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_07a2ca13-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_48ba8fdd-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_48ba8fdd-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_992fc4dd-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_b076c809-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_b076c809-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_b076c809-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_b076c809-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e670955c-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e670955c-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e670955c-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261017_140507_08a4e925-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_54983295-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_54983295-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_54983295-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_54983295-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_6e3c2d09-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id4": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id5": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id6": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id7": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id8": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_7216bdd4-id9": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_aeb11f8f-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_aeb11f8f-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_cb59eb73-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_da948413-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261017_140507_da948413-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261023_143227_4b5c3213-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261023_143227_4b5c3213-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261023_143227_4b5c3213-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261024_012147_176e3c9d-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261024_012147_176e3c9d-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261024_012147_176e3c9d-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    },
+    "20261024_012147_176e3c9d-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W007"
+    }
+  }
+}

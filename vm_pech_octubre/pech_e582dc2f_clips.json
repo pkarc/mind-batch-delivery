@@ -1,0 +1,74 @@
+[
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 0,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id0.mcap",
+  "size": 539229831,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id0.mcap",
+  "stem": "20261014_231702_e582dc2f-id0"
+ },
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 1,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id1.mcap",
+  "size": 514014110,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id1.mcap",
+  "stem": "20261014_231702_e582dc2f-id1"
+ },
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 2,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id2.mcap",
+  "size": 350712165,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id2.mcap",
+  "stem": "20261014_231702_e582dc2f-id2"
+ },
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 3,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id3.mcap",
+  "size": 513880321,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id3.mcap",
+  "stem": "20261014_231702_e582dc2f-id3"
+ },
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 4,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id4.mcap",
+  "size": 222541429,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id4.mcap",
+  "stem": "20261014_231702_e582dc2f-id4"
+ },
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 5,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id5.mcap",
+  "size": 151964080,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id5.mcap",
+  "stem": "20261014_231702_e582dc2f-id5"
+ },
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 6,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id6.mcap",
+  "size": 493261698,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id6.mcap",
+  "stem": "20261014_231702_e582dc2f-id6"
+ },
+ {
+  "group": "20261014_231702_e582dc2f",
+  "idx": 7,
+  "source": "entrada",
+  "url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id7.mcap",
+  "size": 193155960,
+  "entrada_url": "gs://nurvai-mind/entrada/09-12-2026/20261014_231702_e582dc2f/20261014_231702_e582dc2f/20261014_231702_e582dc2f-id7.mcap",
+  "stem": "20261014_231702_e582dc2f-id7"
+ }
+]

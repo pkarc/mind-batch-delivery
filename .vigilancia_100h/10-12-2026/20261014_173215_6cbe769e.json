@@ -1,0 +1,66 @@
+{
+  "version": "R10.2_V137_R145_BALANCED",
+  "input": {
+    "source": "/workspace/handtrack/incoming/20261014_173215_6cbe769e/20261014_173215_6cbe769e.mcap",
+    "size_bytes": 1567301691,
+    "mtime_ns": 1796929170942500114
+  },
+  "input_sha256": "e46ce33941c532011ad644be42cff30348240e8c1c023e25236d31ca27d19106",
+  "config": {
+    "requested_mode": "calibrated",
+    "production_sample": true,
+    "confidence": 0.3,
+    "frame_batch_size": 48,
+    "hand_batch_size": 8,
+    "no_prefetch": true,
+    "accelerometer_up_sign": "auto",
+    "keep_vio_png": false,
+    "calibration_sha256": null,
+    "policy": "R10.2_V137_R145_BALANCED"
+  },
+  "status": "LOCAL_VALIDATED",
+  "external_upload": false,
+  "ownership_certified": false,
+  "segments": [
+    {
+      "id": "20261014_173215_6cbe769e-id0",
+      "file": "20261014_173215_6cbe769e-id0.mcap",
+      "sha256": "65724a95d82313faf1fe94b404235674eb6a18652192c47e2ab52ebdf7c8b02e",
+      "start_ns": "538048196978",
+      "end_ns_exclusive": "1041515176606",
+      "duration_ns": "503466979628",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 15104,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 1136133502,
+      "integrity_sha256": "f71602bd92ea171546ac09a3225f2cdfd19cd3f44c094d0f8707c4f89f023bd7"
+    },
+    {
+      "id": "20261014_173215_6cbe769e-id1",
+      "file": "20261014_173215_6cbe769e-id1.mcap",
+      "sha256": "15044daf37dfdd482be48bcd894942cc950fed46cf1a1b089c5bc296861729a6",
+      "start_ns": "1217048194978",
+      "end_ns_exclusive": "1282948195978",
+      "duration_ns": "65900001000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 1977,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 149494618,
+      "integrity_sha256": "86dd4bcc47cc2128b6832d87e5cb9037b202a4e30c8d7775210d1d5535cffe94"
+    }
+  ],
+  "evidence_sha256": {
+    "pipeline_validation.json": "4cc7ffb8a547f25b30d31142e51127c8d9ffc57fadbe62f8f0f7fb0ee5a304d4",
+    "planning_manifest.json": "027c049e5e07810bb6a18dc0e9f7870f35d6b9411009fe93951c93aeeadff0a2"
+  }
+}

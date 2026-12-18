@@ -1,0 +1,21 @@
+{
+  "groups": 330,
+  "parts": 710,
+  "parts_by_category": {
+    "deliverable_partial": 286,
+    "deliverable_empty": 26,
+    "deliverable_full": 398
+  },
+  "flags": {
+    "part_N_no_split_info": 60
+  },
+  "groups_without_task_context": [],
+  "bad_task_contexts": {},
+  "read_errors": {},
+  "unmatched_in_entrada": [
+    "gs://nurvai-mind/entrada/20260717_210431_fe0088a7/post/hand_track_mediapipe/recording.mcap",
+    "gs://nurvai-mind/entrada/20260821_191101_1e4d631f/20260821_191101_1e4d631f.mcap",
+    "gs://nurvai-mind/entrada/20260821_191121_1650341a/20260821_191121_1650341a.mcap",
+    "gs://nurvai-mind/entrada/electronic_assembly.mcap"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "mode": "BATCH_LIST",
+ "storage_source": "minio-a",
+ "bucket": "web-uploads",
+ "groups": [
+  {
+   "prefix": "2026/10/14/197d6cf5/20261014_173747_223a6e87",
+   "inputs": {
+    "video": "20261014_173747_223a6e87.mp4",
+    "imu": "20261014_173747_223a6e87.imu",
+    "vts": "20261014_173747_223a6e87.vts"
+   },
+   "external_id": "20261014_173747_223a6e87"
+  }
+ ],
+ "idempotency_key": "b2-recordings-2026-12-08-peche-qa90-prueba1"
+}

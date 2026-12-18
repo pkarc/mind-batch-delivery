@@ -1,0 +1,35 @@
+{
+  "PACKAGE SOLUTIONS": {
+    "site_id": "PACKSOL",
+    "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+    "task_category": "Labeling",
+    "gloves": false,
+    "workers": {
+      "0a53e638": "PACKSOL_W001",
+      "4c41d14b": "PACKSOL_W002",
+      "536ab859": "PACKSOL_W003",
+      "6298ed1b": "PACKSOL_W004",
+      "cc20f0c1": "PACKSOL_W005"
+    },
+    "confirmado": true,
+    "_notas": "site_description generada a partir de los task_description del batch (aceptada por el usuario sin cambios); worker_id generados como PACKSOL_W001… por device_tag ascendente"
+  },
+  "Peche": {
+    "site_id": "PECH",
+    "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+    "task_category": "Garment making / sewing",
+    "gloves": false,
+    "workers": {
+      "069df8d8": "PECH_W001",
+      "1f1b2762": "PECH_W002",
+      "635d1e1d": "PECH_W003",
+      "bcba613d": "PECH_W004",
+      "d2a16853": "PECH_W005",
+      "bfcd2b29": "PECH_W006",
+      "c8f22a3a": "PECH_W007",
+      "ce91014d": "PECH_W008"
+    },
+    "confirmado": true,
+    "_notas": "site_id PECH, task_category, gloves, site_description y worker_id confirmados por el usuario (2026-12-10); valores fijos (task_domain manufacturing, setting in_situ, Panoculon Trinet, head, none, 2304x1296) confirmados. site_description redactada por Claude a partir de las descripciones de tarea de los 27 clips de octubre. | worker_id PECH_W006 (bfcd2b29), W007 (c8f22a3a), W008 (ce91014d) confirmados por el usuario el 2026-12-10."
+  }
+}

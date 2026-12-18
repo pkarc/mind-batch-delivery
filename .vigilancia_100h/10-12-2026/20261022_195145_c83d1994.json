@@ -1,0 +1,138 @@
+{
+  "version": "R10.2_V137_R145_BALANCED",
+  "input": {
+    "source": "/workspace/handtrack/incoming/20261022_195145_c83d1994/20261022_195145_c83d1994.mcap",
+    "size_bytes": 2221794725,
+    "mtime_ns": 1796932139352499961
+  },
+  "input_sha256": "e32946d478661fc75cc8c4fe691929afde939a8e72c2aced96378d192e2abacc",
+  "config": {
+    "requested_mode": "calibrated",
+    "production_sample": true,
+    "confidence": 0.3,
+    "frame_batch_size": 48,
+    "hand_batch_size": 8,
+    "no_prefetch": true,
+    "accelerometer_up_sign": "auto",
+    "keep_vio_png": false,
+    "calibration_sha256": null,
+    "policy": "R10.2_V137_R145_BALANCED"
+  },
+  "status": "LOCAL_VALIDATED",
+  "external_upload": false,
+  "ownership_certified": false,
+  "segments": [
+    {
+      "id": "20261022_195145_c83d1994-id0",
+      "file": "20261022_195145_c83d1994-id0.mcap",
+      "sha256": "35dc8ef9e03fc319f555f8ddb50cc0171ca1d451628dcfbc0867f9617256f9ff",
+      "start_ns": "21079054418978",
+      "end_ns_exclusive": "21405387757978",
+      "duration_ns": "326333339000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 9790,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 715284715,
+      "integrity_sha256": "86fa5b37b94de35bf4ab9be934f143dd8dc7175b9282a4f480d060583a733bfa"
+    },
+    {
+      "id": "20261022_195145_c83d1994-id1",
+      "file": "20261022_195145_c83d1994-id1.mcap",
+      "sha256": "b07c7a1f53ceb95de0f3f9e8b58330f42a6c30bceb7b6d60e140441f709eb8de",
+      "start_ns": "21408054425978",
+      "end_ns_exclusive": "21512287758978",
+      "duration_ns": "104233333000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 3127,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 225879716,
+      "integrity_sha256": "ac946c929edd9290264bf1559766987af8cff1d0206fbe99990a8e7d548ceb61"
+    },
+    {
+      "id": "20261022_195145_c83d1994-id2",
+      "file": "20261022_195145_c83d1994-id2.mcap",
+      "sha256": "700cea475731790a65d651d1b7904706b8586637972ef25cc13370246cc4d118",
+      "start_ns": "21515054423978",
+      "end_ns_exclusive": "21626621085978",
+      "duration_ns": "111566662000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 3347,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 241099729,
+      "integrity_sha256": "9bdd9eff96995a4e0a4b357be7db51afbb7256f9fe365c360f6eb75a89a7c573"
+    },
+    {
+      "id": "20261022_195145_c83d1994-id3",
+      "file": "20261022_195145_c83d1994-id3.mcap",
+      "sha256": "7d6974f2b6c4288939586616d3949b90b15f08c7cc66f1c3581137e263a16c21",
+      "start_ns": "21739054427978",
+      "end_ns_exclusive": "21967087770978",
+      "duration_ns": "228033343000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 6841,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 494632448,
+      "integrity_sha256": "3a1615e3cc1e532beb4eb8fcaacff25eac8ec400e9b4997fdaece564201e0f71"
+    },
+    {
+      "id": "20261022_195145_c83d1994-id4",
+      "file": "20261022_195145_c83d1994-id4.mcap",
+      "sha256": "ae0fa8a45c433a3eec81f4688cdfdd45448d0e1791f576c4785259e7d6b62d08",
+      "start_ns": "21971054427978",
+      "end_ns_exclusive": "22542721094978",
+      "duration_ns": "571666667000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 17150,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 1224381168,
+      "integrity_sha256": "521594fa25e369bda934733d6279c414647a74d9ced927673531d25cdbbbf01e"
+    },
+    {
+      "id": "20261022_195145_c83d1994-id5",
+      "file": "20261022_195145_c83d1994-id5.mcap",
+      "sha256": "b73988f7ad5fa95f9cd188dd28082c981cd7afca4d0f623b986cbe783126a536",
+      "start_ns": "22609054427978",
+      "end_ns_exclusive": "22679887757978",
+      "duration_ns": "70833330000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 2125,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 153743998,
+      "integrity_sha256": "0298bca83297957535ad3b99e2d535ee07bb13d8c884895baaab923baa58cd41"
+    }
+  ],
+  "evidence_sha256": {
+    "pipeline_validation.json": "fec8ac85d2b7610757243f5952fc4117a0fde80d95ab7f3b40c406cb67b3af65",
+    "planning_manifest.json": "46e5fa98d6e3079c409590f5ca56a00913fb5a4dcb866fdca39dbf95c266d522"
+  }
+}

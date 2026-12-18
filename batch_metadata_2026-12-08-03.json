@@ -1,0 +1,2123 @@
+{
+  "defaults": {
+    "device_model": "Panoculon Trinet",
+    "mount": "head",
+    "stabilization": "none",
+    "native_resolution": [
+      2304,
+      1296
+    ],
+    "task_domain": "manufacturing",
+    "setting": "in_situ",
+    "flags": []
+  },
+  "clips": {
+    "20260714_183013_e04166f2-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_e04166f2-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_e04166f2-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_e04166f2-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_e04166f2-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_222842_2204d024-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2204d024-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2204d024-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2204d024-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2204d024-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2e9130fc-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2e9130fc-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2e9130fc-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2e9130fc-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2e9130fc-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_2e9130fc-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_336a2fad-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_336a2fad-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_336a2fad-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_48165a04-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_48165a04-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_48165a04-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_48165a04-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_48165a04-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_48165a04-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_8617fe24-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_8617fe24-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_8617fe24-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_8617fe24-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_8617fe24-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_938f3cf7-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_938f3cf7-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_938f3cf7-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_938f3cf7-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_938f3cf7-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_98935019-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_98935019-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_222842_dc68542d-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_05efebc2-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_05efebc2-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_05efebc2-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_05efebc2-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_05efebc2-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_05efebc2-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_1cdd95b5-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_6e7c3629-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_6e7c3629-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_6e7c3629-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_6e7c3629-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_6e7c3629-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_6e7c3629-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_6e7c3629-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id8": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id9": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id10": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id11": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_9465d7d0-id12": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_97f0dd41-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_a4480e4a-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_a4480e4a-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_a4480e4a-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_a4480e4a-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_224045_ab4d1700-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260714_225010_0f7cd858-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_0f7cd858-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_0f7cd858-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_0f7cd858-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d265de3-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d265de3-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d265de3-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d265de3-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d265de3-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d730d7f-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d730d7f-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d730d7f-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d730d7f-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d730d7f-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d730d7f-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_3d730d7f-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_4ba346aa-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_4ba346aa-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_55584111-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_55584111-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_55584111-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_55584111-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_59dd6c4c-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_59dd6c4c-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_59dd6c4c-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_59dd6c4c-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_59dd6c4c-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_671a2c3f-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_671a2c3f-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_671a2c3f-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_671a2c3f-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_671a2c3f-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_671a2c3f-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_74cf6299-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_86f5ce65-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_86f5ce65-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_86f5ce65-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_86f5ce65-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_87963944-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_87963944-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_8afd4224-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_8afd4224-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_a8711d56-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_aa190161-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_aa190161-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_aa190161-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_aa190161-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_aa190161-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_b7e04005-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_b7e04005-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_b7e04005-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_b7e04005-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_ba285a45-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_ba285a45-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_ba285a45-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_c668abfe-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_c668abfe-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_c668abfe-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_c668abfe-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_c668abfe-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_c6a200ed-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id8": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id9": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id10": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id11": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_eaee3d1d-id12": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_ef7f6f37-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_ef7f6f37-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_ef7f6f37-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_f6dbad00-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_f6dbad00-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260715_010724_cda3dbb5-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_010724_cda3dbb5-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_010724_cda3dbb5-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_010724_cda3dbb5-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_010724_cda3dbb5-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_010724_cda3dbb5-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_010724_cda3dbb5-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_010724_cda3dbb5-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011010_a905a29a-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011010_a905a29a-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011010_a905a29a-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011010_a905a29a-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011030_824b1d13-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011150_b48f8b19-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011159_a798110a-id8": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011221_541ef133-id8": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011321_3ac54e08-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260715_011516_2c1ff706-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W003"
+    },
+    "20260715_011619_e814e1f9-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W003"
+    },
+    "20260715_011619_e814e1f9-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W003"
+    },
+    "20260715_011622_3ea83bc5-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W003"
+    },
+    "20260715_011652_7eb89b0f-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011652_7eb89b0f-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011652_7eb89b0f-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011652_7eb89b0f-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011652_7eb89b0f-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011652_7eb89b0f-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011652_7eb89b0f-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011655_7fa2a42b-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_9e98a5de-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_bd06a849-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_bd06a849-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_bd06a849-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011708_bd06a849-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011840_a0255c22-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011840_a0255c22-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011840_a0255c22-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011840_a0255c22-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011845_a57f16f1-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011845_a57f16f1-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011845_a57f16f1-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011845_a57f16f1-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011845_a57f16f1-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011952_f5641e1b-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_011953_df01f089-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012008_31bad8cc-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012010_360caf82-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012010_360caf82-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012010_360caf82-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012010_360caf82-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012033_81e61842-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012055_4fe8796d-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012055_4fe8796d-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260715_012055_4fe8796d-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W001"
+    },
+    "20260716_020019_c8e0569e-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020019_c8e0569e-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020019_c8e0569e-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020019_c8e0569e-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020051_66f6e8ff-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020051_66f6e8ff-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020051_66f6e8ff-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020202_48d451a1-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020202_48d451a1-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020202_48d451a1-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020202_48d451a1-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020202_48d451a1-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020202_48d451a1-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020202_48d451a1-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020214_962b6ab0-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020214_962b6ab0-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020214_962b6ab0-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020228_c2c10792-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020228_c2c10792-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020228_c2c10792-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020228_c2c10792-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020228_c2c10792-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020228_c2c10792-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020313_8d57bbe9-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020411_98c1197b-id8": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020412_89ef0a3d-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020412_89ef0a3d-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260716_020412_89ef0a3d-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260807_031418_4c894ef6-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260807_031418_4c894ef6-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    },
+    "20260807_031418_4c894ef6-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W005"
+    }
+  }
+}

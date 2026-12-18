@@ -1,0 +1,290 @@
+[
+ {
+  "group": "20260716_015439_19f44449",
+  "idx": 3,
+  "stem": "20260716_015439_19f44449_3",
+  "entrada_url": "gs://nurvai-mind/entrada/01-11-2026/20260716_015439_19f44449/20260716_015439_19f44449_3.mcap",
+  "size": 486455839,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260716_020533_30f50492",
+  "idx": 1,
+  "stem": "20260716_020533_30f50492_1",
+  "entrada_url": "gs://nurvai-mind/entrada/01-11-2026/20260716_020533_30f50492/20260716_020533_30f50492_1.mcap",
+  "size": 1598074491,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": false
+ },
+ {
+  "group": "20260716_021254_1d97c739",
+  "idx": 0,
+  "stem": "20260716_021254_1d97c739_0",
+  "entrada_url": "gs://nurvai-mind/entrada/01-11-2026/20260716_021254_1d97c739/20260716_021254_1d97c739_0.mcap",
+  "size": 2098744915,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": false
+ },
+ {
+  "group": "20260716_022843_81930622",
+  "idx": 0,
+  "stem": "20260716_022843_81930622_0",
+  "entrada_url": "gs://nurvai-mind/entrada/01-11-2026/20260716_022843_81930622/20260716_022843_81930622_0.mcap",
+  "size": 1644657545,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": false
+ },
+ {
+  "group": "20260713_162927_a94316b3",
+  "idx": 0,
+  "stem": "20260713_162927_a94316b3_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_a94316b3/20260713_162927_a94316b3_0.mcap",
+  "size": 1620566228,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_a94316b3",
+  "idx": 2,
+  "stem": "20260713_162927_a94316b3_2",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_a94316b3/20260713_162927_a94316b3_2.mcap",
+  "size": 1611435838,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_d5be85cd",
+  "idx": 0,
+  "stem": "20260713_162927_d5be85cd_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_d5be85cd/20260713_162927_d5be85cd_0.mcap",
+  "size": 1599731335,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_d5be85cd",
+  "idx": 1,
+  "stem": "20260713_162927_d5be85cd_1",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_d5be85cd/20260713_162927_d5be85cd_1.mcap",
+  "size": 1660549157,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_d5be85cd",
+  "idx": 2,
+  "stem": "20260713_162927_d5be85cd_2",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_d5be85cd/20260713_162927_d5be85cd_2.mcap",
+  "size": 1605168370,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_e03ca740",
+  "idx": 2,
+  "stem": "20260713_162927_e03ca740_2",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_e03ca740/20260713_162927_e03ca740_2.mcap",
+  "size": 722147278,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_e1c35f2d",
+  "idx": 0,
+  "stem": "20260713_162927_e1c35f2d_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_e1c35f2d/20260713_162927_e1c35f2d_0.mcap",
+  "size": 1636590975,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_e1c35f2d",
+  "idx": 1,
+  "stem": "20260713_162927_e1c35f2d_1",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_e1c35f2d/20260713_162927_e1c35f2d_1.mcap",
+  "size": 1637818292,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_162927_e1c35f2d",
+  "idx": 3,
+  "stem": "20260713_162927_e1c35f2d_3",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_162927_e1c35f2d/20260713_162927_e1c35f2d_3.mcap",
+  "size": 1641229939,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_22396f2d",
+  "idx": 1,
+  "stem": "20260713_170543_22396f2d_1",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_22396f2d/20260713_170543_22396f2d_1.mcap",
+  "size": 483532537,
+  "causa_fallo_anotacion": "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': ",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_2361d867",
+  "idx": 0,
+  "stem": "20260713_170543_2361d867_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_2361d867/20260713_170543_2361d867_0.mcap",
+  "size": 1649604886,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_3122f55b",
+  "idx": 0,
+  "stem": "20260713_170543_3122f55b_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_3122f55b/20260713_170543_3122f55b_0.mcap",
+  "size": 1578330836,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_68882c0c",
+  "idx": 0,
+  "stem": "20260713_170543_68882c0c_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_68882c0c/20260713_170543_68882c0c_0.mcap",
+  "size": 1636548329,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_68882c0c",
+  "idx": 2,
+  "stem": "20260713_170543_68882c0c_2",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_68882c0c/20260713_170543_68882c0c_2.mcap",
+  "size": 411710428,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_7e6ff21e",
+  "idx": 0,
+  "stem": "20260713_170543_7e6ff21e_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_7e6ff21e/20260713_170543_7e6ff21e_0.mcap",
+  "size": 1749506308,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_8383298a",
+  "idx": 0,
+  "stem": "20260713_170543_8383298a_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_8383298a/20260713_170543_8383298a_0.mcap",
+  "size": 1734744611,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_8383298a",
+  "idx": 1,
+  "stem": "20260713_170543_8383298a_1",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_8383298a/20260713_170543_8383298a_1.mcap",
+  "size": 1808387018,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_985bbac6",
+  "idx": 1,
+  "stem": "20260713_170543_985bbac6_1",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_985bbac6/20260713_170543_985bbac6_1.mcap",
+  "size": 933047127,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_bcf404c2",
+  "idx": 0,
+  "stem": "20260713_170543_bcf404c2_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_bcf404c2/20260713_170543_bcf404c2_0.mcap",
+  "size": 1664452465,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_e290ded3",
+  "idx": 0,
+  "stem": "20260713_170543_e290ded3_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_e290ded3/20260713_170543_e290ded3_0.mcap",
+  "size": 1752742953,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_f64d14ba",
+  "idx": 1,
+  "stem": "20260713_170543_f64d14ba_1",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_f64d14ba/20260713_170543_f64d14ba_1.mcap",
+  "size": 1555439370,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_f64d14ba",
+  "idx": 2,
+  "stem": "20260713_170543_f64d14ba_2",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_f64d14ba/20260713_170543_f64d14ba_2.mcap",
+  "size": 1489654899,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_170543_fbc3a297",
+  "idx": 0,
+  "stem": "20260713_170543_fbc3a297_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_170543_fbc3a297/20260713_170543_fbc3a297_0.mcap",
+  "size": 1634016969,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_171454_1491d620",
+  "idx": 0,
+  "stem": "20260713_171454_1491d620_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_171454_1491d620/20260713_171454_1491d620_0.mcap",
+  "size": 1279445551,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": false
+ },
+ {
+  "group": "20260713_171454_1fd1d14a",
+  "idx": 0,
+  "stem": "20260713_171454_1fd1d14a_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_171454_1fd1d14a/20260713_171454_1fd1d14a_0.mcap",
+  "size": 1542460655,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_171454_f8c6e52d",
+  "idx": 0,
+  "stem": "20260713_171454_f8c6e52d_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_171454_f8c6e52d/20260713_171454_f8c6e52d_0.mcap",
+  "size": 1989143557,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_182449_3305a745",
+  "idx": 0,
+  "stem": "20260713_182449_3305a745_0",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_182449_3305a745/20260713_182449_3305a745_0.mcap",
+  "size": 1690990338,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ },
+ {
+  "group": "20260713_211012_aaaeccf4",
+  "idx": 1,
+  "stem": "20260713_211012_aaaeccf4_1",
+  "entrada_url": "gs://nurvai-mind/entrada/20260713_211012_aaaeccf4/20260713_211012_aaaeccf4_1.mcap",
+  "size": 2234371606,
+  "causa_fallo_anotacion": "429 RESOURCE_EXHAUSTED",
+  "sesion_ya_entregada_incompleta": true
+ }
+]

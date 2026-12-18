@@ -1,0 +1,639 @@
+{
+  "defaults": {
+    "device_model": "Panoculon Trinet",
+    "mount": "head",
+    "stabilization": "none",
+    "native_resolution": [
+      2304,
+      1296
+    ],
+    "task_domain": "manufacturing",
+    "setting": "in_situ",
+    "flags": []
+  },
+  "clips": {
+    "20260714_183013_0c133cd7-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_0c133cd7-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_0c133cd7-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_10f143d9-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_10f143d9-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_10f143d9-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_10f143d9-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_10f143d9-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_116af271-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_116af271-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_116af271-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_116af271-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_116af271-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_116af271-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id6": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_21734077-id7": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_22e4ef2a-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_22e4ef2a-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_22e4ef2a-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_22e4ef2a-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_22e4ef2a-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_22e4ef2a-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_46dfe7af-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_46dfe7af-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_46dfe7af-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_46dfe7af-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_46dfe7af-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_46dfe7af-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_4f5f33c1-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_4f5f33c1-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_4f5f33c1-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_4f5f33c1-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_7a00db63-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_7a00db63-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_7a00db63-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_7a00db63-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_8b380e85-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_8b380e85-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_8b380e85-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_8d4b5bca-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_b0ebc72b-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_b0ebc72b-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_b0ebc72b-id2": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_b0ebc72b-id3": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_b0ebc72b-id4": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_183013_b0ebc72b-id5": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_06970f16-id0": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20260714_225010_06970f16-id1": {
+      "site_id": "PACKSOL",
+      "site_description": "Workers inspect, rewind, splice, trim and prepare rolls of printed adhesive labels at a stainless steel workbench in a label converting shop. They unroll strips of labels to check print quality and defects, peel or remove defective labels, and wind or join the strips onto cardboard cores using scissors and tape, sometimes logging production data or packing the finished rolls.",
+      "task_category": "Labeling",
+      "gloves": false,
+      "worker_id": "PACKSOL_W002"
+    },
+    "20261014_173747_710589b6-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173747_710589b6-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173747_710589b6-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173747_a5f45e93-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173747_a5f45e93-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id4": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id5": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id6": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_173840_380f3fd3-id7": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W004"
+    },
+    "20261014_180048_3a49df77-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_180048_da188b0d-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W003"
+    },
+    "20261014_231702_204a1211-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id4": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id5": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id6": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261014_231702_e582dc2f-id7": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261017_140507_d2f04458-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W005"
+    },
+    "20261019_223930_54d85e8c-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W001"
+    },
+    "20261019_223930_54d85e8c-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W001"
+    },
+    "20261019_223930_54d85e8c-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W001"
+    },
+    "20261019_223930_54d85e8c-id3": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W001"
+    },
+    "20261019_223930_54d85e8c-id4": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W001"
+    },
+    "20261019_223930_54d85e8c-id5": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W001"
+    },
+    "20261019_223930_54d85e8c-id6": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W001"
+    },
+    "20261023_143227_e1016e64-id0": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261023_143227_e1016e64-id1": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    },
+    "20261023_143227_e1016e64-id2": {
+      "site_id": "PECH",
+      "site_description": "Workers assemble garments at industrial sewing machines in a garment workshop. They align and fold cut fabric pieces (panels, straps, hems, shoulder pads), guide the seams under the presser foot and needle, trim threads with scissors or snips, and inspect the stitched seams; some also press and fold fabric pieces with an iron on an ironing board.",
+      "task_category": "Garment making / sewing",
+      "gloves": false,
+      "worker_id": "PECH_W002"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "mode": "BATCH_LIST",
+ "storage_source": "minio-a",
+ "bucket": "trinet",
+ "groups": [
+  {
+   "prefix": "2026/07/13/4c41d14b/20260713_162927_a94316b3",
+   "inputs": {
+    "video": "20260713_162927_a94316b3.mp4",
+    "imu": "20260713_162927_a94316b3.imu",
+    "vts": "20260713_162927_a94316b3.vts"
+   },
+   "external_id": "20260713_162927_a94316b3"
+  },
+  {
+   "prefix": "2026/07/13/cc20f0c1/20260713_170543_0c26fb06",
+   "inputs": {
+    "video": "20260713_170543_0c26fb06.mp4",
+    "imu": "20260713_170543_0c26fb06.imu",
+    "vts": "20260713_170543_0c26fb06.vts"
+   },
+   "external_id": "20260713_170543_0c26fb06"
+  }
+ ],
+ "idempotency_key": "b2-recordings-2026-12-04-prueba2"
+}

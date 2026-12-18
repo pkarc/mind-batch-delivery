@@ -1,0 +1,66 @@
+{
+  "version": "R10.2_V137_R145_BALANCED",
+  "input": {
+    "source": "/workspace/handtrack/incoming/20261017_140507_aeb11f8f/20261017_140507_aeb11f8f.mcap",
+    "size_bytes": 318910374,
+    "mtime_ns": 1796931074340500116
+  },
+  "input_sha256": "1f2e3fcfe35402a28a2f2fea3ec6cabad622740f78c9c0edb6aa1e9d278ca345",
+  "config": {
+    "requested_mode": "calibrated",
+    "production_sample": true,
+    "confidence": 0.3,
+    "frame_batch_size": 48,
+    "hand_batch_size": 8,
+    "no_prefetch": true,
+    "accelerometer_up_sign": "auto",
+    "keep_vio_png": false,
+    "calibration_sha256": null,
+    "policy": "R10.2_V137_R145_BALANCED"
+  },
+  "status": "LOCAL_VALIDATED",
+  "external_upload": false,
+  "ownership_certified": false,
+  "segments": [
+    {
+      "id": "20261017_140507_aeb11f8f-id0",
+      "file": "20261017_140507_aeb11f8f-id0.mcap",
+      "sha256": "792a45c0f9049b92fda8125564de45747b3d1038e256eb4f616fd9a920f5e272",
+      "start_ns": "234952862978",
+      "end_ns_exclusive": "362486198978",
+      "duration_ns": "127533336000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 3826,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 296842531,
+      "integrity_sha256": "5a9a5780af96bb8fd14a3be942831b4e1771af40f46e0c207078a0a8cfe47ccc"
+    },
+    {
+      "id": "20261017_140507_aeb11f8f-id1",
+      "file": "20261017_140507_aeb11f8f-id1.mcap",
+      "sha256": "9490d484fe0560c479150e451704d55c7d2e73c5c9707ea185ba19baded30512",
+      "start_ns": "363952865978",
+      "end_ns_exclusive": "437919548978",
+      "duration_ns": "73966683000",
+      "video": [
+        {
+          "topic": "/camera/image/compressed",
+          "channel": 4,
+          "decoded_frames": 2219,
+          "codec": "h264"
+        }
+      ],
+      "size_bytes": 169834148,
+      "integrity_sha256": "519133c184ee319aa1d5b33255c3bf26e276d62b735b49665c7e2adb8cd89e01"
+    }
+  ],
+  "evidence_sha256": {
+    "pipeline_validation.json": "a7c31891be14c84c24f2310f643c257ae48a29dd12deff79e5e801e2017ccdfe",
+    "planning_manifest.json": "f167623f495404f2272cb8b82d59399c0ff49f359e3bb8876b2be089e11cb7e2"
+  }
+}
